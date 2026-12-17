@@ -42,12 +42,12 @@ I am interested in systems that can observe state
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-- Dec 16, 2026: opened pull request [#673](https://github.com/jamesmurdza/background-agents) in [jamesmurdza/background-agents](https://github.com/jamesmurdza/background-agents).
-- Dec 16, 2026: opened pull request [#672](https://github.com/jamesmurdza/background-agents) in [jamesmurdza/background-agents](https://github.com/jamesmurdza/background-agents).
-- Dec 16, 2026: merged pull request [#671](https://github.com/jamesmurdza/background-agents) in [jamesmurdza/background-agents](https://github.com/jamesmurdza/background-agents).
-- Dec 16, 2026: closed issue [#589](https://github.com/jamesmurdza/background-agents/issues/589) in [jamesmurdza/background-agents](https://github.com/jamesmurdza/background-agents).
-- Dec 16, 2026: opened pull request [#671](https://github.com/jamesmurdza/background-agents) in [jamesmurdza/background-agents](https://github.com/jamesmurdza/background-agents).
-- Dec 15, 2026: merged pull request [#669](https://github.com/jamesmurdza/background-agents) in [jamesmurdza/background-agents](https://github.com/jamesmurdza/background-agents).
+- Dec 17, 2026: closed issue [#11](https://github.com/Masjid-Syamsul-Ulum/web-informasi/issues/11) in [Masjid-Syamsul-Ulum/web-informasi](https://github.com/Masjid-Syamsul-Ulum/web-informasi).
+- Dec 17, 2026: merged pull request [#12](https://github.com/Masjid-Syamsul-Ulum/web-informasi) in [Masjid-Syamsul-Ulum/web-informasi](https://github.com/Masjid-Syamsul-Ulum/web-informasi).
+- Dec 17, 2026: opened pull request [#12](https://github.com/Masjid-Syamsul-Ulum/web-informasi) in [Masjid-Syamsul-Ulum/web-informasi](https://github.com/Masjid-Syamsul-Ulum/web-informasi).
+- Dec 17, 2026: opened issue [#11](https://github.com/Masjid-Syamsul-Ulum/web-informasi/issues/11) in [Masjid-Syamsul-Ulum/web-informasi](https://github.com/Masjid-Syamsul-Ulum/web-informasi).
+- Dec 17, 2026: opened pull request [#674](https://github.com/jamesmurdza/background-agents) in [jamesmurdza/background-agents](https://github.com/jamesmurdza/background-agents).
+- Dec 17, 2026: closed issue [#9](https://github.com/Masjid-Syamsul-Ulum/web-informasi/issues/9) in [Masjid-Syamsul-Ulum/web-informasi](https://github.com/Masjid-Syamsul-Ulum/web-informasi).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
